@@ -4,8 +4,15 @@ import Food from "../assets/Food.jpeg";
 import saas from "../assets/saas.jpeg";
 import ecommerce from "../assets/ecommerce.jpeg";
 import TaskManager from "../assets/TaskManager.jpeg";
+<<<<<<< HEAD
 import portfolioWeb from "../assets/portfolioWeb.jpeg"
 import Footer from "../components/Footer";
+=======
+import portfolioWeb from "../assets/portfolioWeb.jpeg";
+import Footer from "../components/Footer";
+import { LazyLoadImage } from "react-lazy-load-image-component";
+import "react-lazy-load-image-component/src/effects/blur.css";
+>>>>>>> 0d6fbae9034e3acbe33f8c731a94e50d96d04ade
 
 const projects = [
   {
@@ -69,10 +76,18 @@ const Portfolio = () => {
               className="bg-[#1e1638] rounded-2xl overflow-hidden shadow-lg hover:scale-[1.02] transition"
             >
               {/* Image */}
+<<<<<<< HEAD
               <img
                 src={item.img}
                 alt={item.title}
                 className="h-56 w-full object-cover"
+=======
+              <LazyLoadImage
+                src={item.img}
+                alt={item.title}
+                effect="blur"
+                className="h-full w-full object-cover"
+>>>>>>> 0d6fbae9034e3acbe33f8c731a94e50d96d04ade
               />
 
               {/* Content */}

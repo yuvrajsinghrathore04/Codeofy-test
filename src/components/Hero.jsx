@@ -1,4 +1,6 @@
 import { motion } from "framer-motion";
+import { Link } from "react-router-dom";
+
 
 const Hero = () => {
   return (
@@ -47,10 +49,27 @@ const Hero = () => {
           >
             View Portfolio
           </motion.button>
+          <Link to="/services">
+            <motion.button
+              whileHover={{ scale: 1.08 }}
+              className="bg-gradient-to-r from-purple-500 to-indigo-500 px-8 py-4 rounded-xl font-semibold shadow-lg"
+            >
+              Get Started →
+            </motion.button>
+          </Link>
+
+          <Link to="/portfolio">
+            <motion.button
+              whileHover={{ scale: 1.05 }}
+              className="border border-white/30 px-8 py-4 rounded-xl"
+            >
+              View Portfolio
+            </motion.button>
+          </Link>
         </div>
       </motion.div>
     </section>
   );
 };
-
+export default Hero;
 export default Hero;

@@ -5,6 +5,10 @@ import Services from './pages/Services'
 import Portfolio from './pages/Portfolio'
 import Contact from './pages/Contact'
 import Testimonials from './pages/Testimonials'
+<<<<<<< HEAD
+=======
+import Checkout from './pages/Checkout'
+>>>>>>> 0d6fbae9034e3acbe33f8c731a94e50d96d04ade
 
 function App() {
   return (
@@ -16,6 +20,10 @@ function App() {
       <Route path='/testimonials' element={<Testimonials/>}></Route>
       <Route path='/portfolio' element={<Portfolio/>}></Route>
       <Route path='/contact' element={<Contact/>}></Route>
+<<<<<<< HEAD
+=======
+      <Route path='/checkout' element={<Checkout/>}></Route>
+>>>>>>> 0d6fbae9034e3acbe33f8c731a94e50d96d04ade
     </Routes>
     </BrowserRouter>
   )

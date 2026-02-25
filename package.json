@@ -15,6 +15,10 @@
     "lucide-react": "^0.575.0",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
+<<<<<<< HEAD
+=======
+    "react-lazy-load-image-component": "^1.6.3",
+>>>>>>> 0d6fbae9034e3acbe33f8c731a94e50d96d04ade
     "react-router-dom": "^7.13.0",
     "tailwindcss": "^4.2.0"
   },
